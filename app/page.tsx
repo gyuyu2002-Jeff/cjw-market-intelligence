@@ -266,83 +266,83 @@ const intelligence: Intelligence[] = [
     score: 92,
   },
   {
-    id: 77170970,
+    id: 66570700,
     region: "台灣",
     topic: "市場趨勢",
-    title: "「台灣全民安全包」12/18起全家、全聯、萬家福開放預購！從常溫備糧到避難用品 民眾可依需求自行配置 - 食力 foodNEXT",
-    summary: "2026-12-16 07:06，食力 foodNEXT發布一則來自taiwan的市場趨勢情報，主題為「「台灣全民安全包」12/18起全家、全聯、萬家福開放預購！從常溫備糧到避難用品 民眾可依需求自行配置 - 食力 foodNEXT」。從標題可辨識的關鍵訊號包括需求，顯示事件與市場趨勢相關；目前僅依 RSS 標題與來源欄位整理，仍應點擊原始連結核對完整內容。",
+    title: "蔬食市場如何走向下一階段？從植物肉、原型食材到餐飲體驗的轉型 - 食力 foodNEXT",
+    summary: "2026-12-16 13:56，食力 foodNEXT發布一則來自taiwan的市場趨勢情報，主題為「蔬食市場如何走向下一階段？從植物肉、原型食材到餐飲體驗的轉型 - 食力 foodNEXT」。從標題可辨識的關鍵訊號包括市場，顯示事件與市場趨勢相關；目前僅依 RSS 標題與來源欄位整理，仍應點擊原始連結核對完整內容。",
     impact: "市場訊號顯示需求、價格或通路正在變化，齋滋味應以實際回購與使用情境驗證，而非只追逐單一話題。",
     action: "持續追蹤價格、通路與消費者需求訊號，將具一致性的變化納入下一季產品與業務規劃。",
     owner: "產品研發",
     source: "食力 foodNEXT",
-    url: "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qaldXMTZpeG9kazZocVh0aWl4ak9Pb3J0MVlkQXBxRm9kLUhhM0w3c0lZNEhDTlNpUzRkRHdFMi1GMTE0UlQzVnZOMm9FUVJMVk05dG5yN29CM0ZGMFdCdkpOcmc?oc=5",
+    url: "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HOVdyVGR3SGd3TXA4UkcyREFabXBiS2lZVDh6THliRDBZSVMxd3RLWlNGaW9MOGc3V2hrVWdKMlZDSUh6VVNIb0dNV3pPaGFlYmZUeU5UczkxeVk?oc=5",
     priority: "中",
     publishedAt: "2026-12-16",
-    collectedAt: "2026-12-19",
+    collectedAt: "2026-12-20",
     score: 75,
   },
   {
-    id: 97066495,
+    id: 39673685,
+    region: "台灣",
+    topic: "新產品上市",
+    title: "【十大美味新品及消費者喜愛大獎】營養強化、蔬食升級、經典風味再造！2026年度十大美味新品揭示食品價值升級策略 - 食力 foodNEXT",
+    summary: "2026-12-15 16:01，食力 foodNEXT發布一則來自taiwan的新產品上市情報，主題為「【十大美味新品及消費者喜愛大獎】營養強化、蔬食升級、經典風味再造！2026年度十大美味新品揭示食品價值升級策略 - 食力 foodNEXT」。從標題可辨識的關鍵訊號包括新品，顯示事件與新產品上市相關；目前僅依 RSS 標題與來源欄位整理，仍應點擊原始連結核對完整內容。",
+    impact: "新品會改變消費者對口味、便利性或價格的期待，齋滋味可從使用情境與差異化價值尋找機會。",
+    action: "拆解新品的成分、口味、價格與使用情境，評估在地化開發及現有產品線的替代風險。",
+    owner: "產品研發",
+    source: "食力 foodNEXT",
+    url: "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FWXF0Yjk4RUZSZ1FEU2Nmb0lHbEVsT1pyUllOaWtMSzZWeFZOTlJ6QXZPNEpjemE2QnNibGFiVWRXUTM3bVF0bkRpNWxtM0xlbU5ZNFZVdk5UdVI5SXVZdGRGMHZ0dw?oc=5",
+    priority: "中",
+    publishedAt: "2026-12-15",
+    collectedAt: "2026-12-20",
+    score: 75,
+  },
+  {
+    id: 73216292,
+    region: "台灣",
+    topic: "同業動態",
+    title: "蔬食的未來 不是讓全世界都吃素！從松珍世界蔬食餐桌看全球飲食的下一場變革 - 食力 foodNEXT",
+    summary: "2026-11-30 08:00，食力 foodNEXT發布一則來自taiwan的同業動態情報，主題為「蔬食的未來 不是讓全世界都吃素！從松珍世界蔬食餐桌看全球飲食的下一場變革 - 食力 foodNEXT」。從標題可辨識的關鍵訊號包括松珍，顯示事件與同業動態相關；目前僅依 RSS 標題與來源欄位整理，仍應點擊原始連結核對完整內容。",
+    impact: "同業動作反映競爭者正在調整產品、產能或通路布局，齋滋味需比較自身的口感、價格與供應優勢。",
+    action: "建立競品追蹤卡，記錄其產品、價格、通路與產能變化，並安排主力品項的差異化比較。",
+    owner: "產品研發",
+    source: "食力 foodNEXT",
+    url: "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sa252M3JXb0I0MzlCY1ItWGc5UE5PZ0I0aUpGUF9RWTdHc3VUWEJaRHU5R1RsVC16d0xwUlFoUmdtUXJnSEhfc1l2YVRsSF9jSHJRaXdxeGYtd0lZT0hXMFA5Y1k2UQ?oc=5",
+    priority: "中",
+    publishedAt: "2026-11-30",
+    collectedAt: "2026-12-20",
+    score: 75,
+  },
+  {
+    id: 28881336,
     region: "台灣",
     topic: "市場趨勢",
-    title: "饗賓轉上市在即！從饗食天堂、漢來海港逾1.5萬則Google評論看台灣吃到飽市場的經營痛點 - 食力 foodNEXT",
-    summary: "2026-12-14 04:29，食力 foodNEXT發布一則來自taiwan的市場趨勢情報，主題為「饗賓轉上市在即！從饗食天堂、漢來海港逾1.5萬則Google評論看台灣吃到飽市場的經營痛點 - 食力 foodNEXT」。從標題可辨識的關鍵訊號包括市場，顯示事件與市場趨勢相關；目前僅依 RSS 標題與來源欄位整理，仍應點擊原始連結核對完整內容。",
+    title: "2026關渡人文藝術週12/19登場！40攤蔬食名店、6輛餐車集結 紙風車劇團免費演出 - 食力 foodNEXT",
+    summary: "2026-11-23 08:00，食力 foodNEXT發布一則來自taiwan的市場趨勢情報，主題為「2026關渡人文藝術週12/19登場！40攤蔬食名店、6輛餐車集結 紙風車劇團免費演出 - 食力 foodNEXT」。從標題可辨識的關鍵訊號包括相關市場訊號，顯示事件與市場趨勢相關；目前僅依 RSS 標題與來源欄位整理，仍應點擊原始連結核對完整內容。",
     impact: "市場訊號顯示需求、價格或通路正在變化，齋滋味應以實際回購與使用情境驗證，而非只追逐單一話題。",
     action: "持續追蹤價格、通路與消費者需求訊號，將具一致性的變化納入下一季產品與業務規劃。",
     owner: "產品研發",
     source: "食力 foodNEXT",
-    url: "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zS3kwcjRXbXdITGl0VlpBOURxajBwN1hCbWY0NlhjaENNYU1MbXh4ZUg2NDMxMHN3cGEwbzBWMTNlZnZmQjlzLUtGa0hCT1BGRTkzUEg5bmxYUTE3Y0p4UlFlR3J2NlVUblE?oc=5",
+    url: "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tQndrRlZyQzgySFhFaFU1MlpXNE5zZmtTRFgyVXlHbWFTOGZGTXZhUWhoSkt5MHpXcUNqQVBQbktVcHJYR2ZmTWRhN0diWWtRM0ZkX29KOG1MeGo0Tm1OUmxWbjY?oc=5",
     priority: "中",
-    publishedAt: "2026-12-14",
-    collectedAt: "2026-12-19",
+    publishedAt: "2026-11-23",
+    collectedAt: "2026-12-20",
     score: 75,
   },
   {
-    id: 77312299,
-    region: "台灣",
-    topic: "市場趨勢",
-    title: "優格、布丁也能用紙盒裝！利樂開發全開式方形紙盒 搶攻塑膠杯主導的食品市場 - 食力 foodNEXT",
-    summary: "2026-12-12 14:00，食力 foodNEXT發布一則來自taiwan的市場趨勢情報，主題為「優格、布丁也能用紙盒裝！利樂開發全開式方形紙盒 搶攻塑膠杯主導的食品市場 - 食力 foodNEXT」。從標題可辨識的關鍵訊號包括市場，顯示事件與市場趨勢相關；目前僅依 RSS 標題與來源欄位整理，仍應點擊原始連結核對完整內容。",
-    impact: "市場訊號顯示需求、價格或通路正在變化，齋滋味應以實際回購與使用情境驗證，而非只追逐單一話題。",
-    action: "持續追蹤價格、通路與消費者需求訊號，將具一致性的變化納入下一季產品與業務規劃。",
-    owner: "產品研發",
-    source: "食力 foodNEXT",
-    url: "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pbHZkS2poRjNVWlJQQUtfM3RadjRnZmR1LXNJa3FsSzAybWs5NDJrTFVPUm16M1R4VkJOSURuWDFwSjY4VG5zZjBRX09LSjdoa3cybUo5bkJxWGNKaUdIZ3VxSG1mY1Ju?oc=5",
-    priority: "中",
-    publishedAt: "2026-12-12",
-    collectedAt: "2026-12-19",
-    score: 75,
-  },
-  {
-    id: 63869931,
+    id: 39144026,
     region: "台灣",
     topic: "技術創新",
-    title: "做味噌、醬油的麴菌也能成為新蛋白來源！日本丸大食品攜手挪威新創開發菌絲體食品 - 食力 foodNEXT",
-    summary: "2026-12-12 16:00，食力 foodNEXT發布一則來自taiwan的技術創新情報，主題為「做味噌、醬油的麴菌也能成為新蛋白來源！日本丸大食品攜手挪威新創開發菌絲體食品 - 食力 foodNEXT」。從標題可辨識的關鍵訊號包括蛋白，顯示事件與技術創新相關；目前僅依 RSS 標題與來源欄位整理，仍應點擊原始連結核對完整內容。",
+    title: "吃蔬食也能兼顧營養、美味與肌力？2026灃食永續飲食國際論壇探索植物性蛋白的多元價值 - 食力 foodNEXT",
+    summary: "2026-11-26 08:00，食力 foodNEXT發布一則來自taiwan的技術創新情報，主題為「吃蔬食也能兼顧營養、美味與肌力？2026灃食永續飲食國際論壇探索植物性蛋白的多元價值 - 食力 foodNEXT」。從標題可辨識的關鍵訊號包括蛋白，顯示事件與技術創新相關；目前僅依 RSS 標題與來源欄位整理，仍應點擊原始連結核對完整內容。",
     impact: "新原料或製程可能改善口感、營養與量產穩定性，也可能提高研發驗證與法規審查需求。",
     action: "請產品研發評估原料、加工技術與感官表現，安排小規模配方或口感測試以驗證可行性。",
     owner: "產品研發",
     source: "食力 foodNEXT",
-    url: "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BWHNwWXBkOTZ2R3NmY2pGQmpoMDFkMmQwdGZ2NGxEM1g0eTA3bm9nRzY4VmFMbmVyWENad05uOUF4RHJ1MTA2dkpTUmFYUlM3WEE3eDlaRlRUWkxiU3QyMTJKcEJEdkM1anU0?oc=5",
+    url: "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pd3d2SGhGck0xYmxOOGF4TTdRWGo3eHF0dFBQby13R3htbjdWYXBENjlOOVpHZGJubGdIWWZEOWhSU3AxdVNwLTZjX2JsRHZydkVDNTVlckdWZjR3Y3JMWVJzQjk?oc=5",
     priority: "中",
-    publishedAt: "2026-12-12",
-    collectedAt: "2026-12-19",
-    score: 75,
-  },
-  {
-    id: 4389544,
-    region: "台灣",
-    topic: "技術創新",
-    title: "養好腸道菌不只靠膳食纖維！研究發現「類纖維蛋白」也是腸道菌的重要養分 - 食力 foodNEXT",
-    summary: "2026-12-12 16:00，食力 foodNEXT發布一則來自taiwan的技術創新情報，主題為「養好腸道菌不只靠膳食纖維！研究發現「類纖維蛋白」也是腸道菌的重要養分 - 食力 foodNEXT」。從標題可辨識的關鍵訊號包括研究、蛋白，顯示事件與技術創新相關；目前僅依 RSS 標題與來源欄位整理，仍應點擊原始連結核對完整內容。",
-    impact: "新原料或製程可能改善口感、營養與量產穩定性，也可能提高研發驗證與法規審查需求。",
-    action: "請產品研發評估原料、加工技術與感官表現，安排小規模配方或口感測試以驗證可行性。",
-    owner: "產品研發",
-    source: "食力 foodNEXT",
-    url: "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkM2VVYUQwM3liZVoxdm4ta1V5WlYwVUUyOHN5dmVWUkx5cUR1TW82M1FLZHBCTHlWazNlR3kwaFZrQ2FxNC1od1pMT0kxeks1NldJRTMxeWFfa2NwQkFVMkREblY?oc=5",
-    priority: "中",
-    publishedAt: "2026-12-12",
-    collectedAt: "2026-12-19",
+    publishedAt: "2026-11-26",
+    collectedAt: "2026-12-20",
     score: 75,
   }
 ];
@@ -419,7 +419,7 @@ const amazonWatch: AmazonProductItem[] = [
     insight: "主打常溫保存突破北美冷鏈高運費痛點；留意商品大標題為 Luncheon Meat Slices 而五點描述提及 vegan bacon strips，建議持續觀察買家對切型之評論回饋。",
     latestReview: "目前為新品上架階段（0 則買家評論），系統每日 06:00 自動巡檢破蛋首評、價格變動與庫存狀態。",
     url: "https://www.amazon.com/dp/B0H68ZJF27",
-    checkedAt: "2026/12/19 09:01",
+    checkedAt: "2026/12/20 08:29",
     alertFlag: "正常"
   },
   {
@@ -436,7 +436,7 @@ const amazonWatch: AmazonProductItem[] = [
     insight: "列為 Amazon 品牌旗艦館（VEGAN SELECT SINCE 1993）首頁核心單品，直接鎖定北美早餐、早午餐與漢堡夾層的純素培根（Vegan Bacon）高頻消費場景。",
     latestReview: "目前為新品上架階段（0 則買家評論），系統每日 06:00 自動巡檢破蛋首評、價格變動與庫存狀態。",
     url: "https://www.amazon.com/dp/B0GF6K7B6G",
-    checkedAt: "2026/12/19 09:01",
+    checkedAt: "2026/12/20 08:29",
     alertFlag: "正常"
   }
 ];
@@ -696,7 +696,7 @@ export default function Home() {
           </div>
           <div className="masthead-meta">
             <div className="date-line">
-              <p className="eyebrow">2026年12月19日・星期六</p>
+              <p className="eyebrow">2026年12月20日・星期日</p>
             </div>
             <div className="summary-line">今日彙整 {freshIntelligence.length} 則 · {highPriorityCount} 則核心關注</div>
           </div>
@@ -704,7 +704,7 @@ export default function Home() {
 
         <div className="subline-bar">
           <div>台灣 / 美國 / 澳洲 / 歐洲市場 · 每日自動更新</div>
-          <div>最後更新：<time dateTime="2026-12-19T09:01:39+08:00">2026/12/19 09:01</time></div>
+          <div>最後更新：<time dateTime="2026-12-20T08:29:23+08:00">2026/12/20 08:29</time></div>
         </div>
 
         <section className="briefing" id="today">
@@ -979,7 +979,7 @@ export default function Home() {
             <div className="reputation-intro">
               <p className="section-kicker">REPUTATION WATCH</p>
               <h2>齋之味網路風評</h2>
-              <p>每日 06:00 檢查公開評價與品牌提及；Google 評論最近查核：2026/12/19 09:01。</p>
+              <p>每日 06:00 檢查公開評價與品牌提及；Google 評論最近查核：2026/12/20 08:29。</p>
             </div>
             <div className="reputation-grid">
               {reputationWatch.map((item) => (
