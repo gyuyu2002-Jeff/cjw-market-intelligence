@@ -266,83 +266,83 @@ const intelligence: Intelligence[] = [
     score: 92,
   },
   {
-    id: 77170970,
-    region: "台灣",
-    topic: "市場趨勢",
-    title: "「台灣全民安全包」12/18起全家、全聯、萬家福開放預購！從常溫備糧到避難用品 民眾可依需求自行配置 - 食力 foodNEXT",
-    summary: "2026-12-16 07:06，食力 foodNEXT發布一則來自taiwan的市場趨勢情報，主題為「「台灣全民安全包」12/18起全家、全聯、萬家福開放預購！從常溫備糧到避難用品 民眾可依需求自行配置 - 食力 foodNEXT」。從標題可辨識的關鍵訊號包括需求，顯示事件與市場趨勢相關；目前僅依 RSS 標題與來源欄位整理，仍應點擊原始連結核對完整內容。",
-    impact: "市場訊號顯示需求、價格或通路正在變化，齋滋味應以實際回購與使用情境驗證，而非只追逐單一話題。",
-    action: "持續追蹤價格、通路與消費者需求訊號，將具一致性的變化納入下一季產品與業務規劃。",
-    owner: "產品研發",
-    source: "食力 foodNEXT",
-    url: "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qaldXMTZpeG9kazZocVh0aWl4ak9Pb3J0MVlkQXBxRm9kLUhhM0w3c0lZNEhDTlNpUzRkRHdFMi1GMTE0UlQzVnZOMm9FUVJMVk05dG5yN29CM0ZGMFdCdkpOcmc?oc=5",
-    priority: "中",
-    publishedAt: "2026-12-16",
-    collectedAt: "2026-12-21",
-    score: 75,
-  },
-  {
-    id: 94668679,
-    region: "台灣",
-    topic: "技術創新",
-    title: "吃素容易貧血？營養師揭「造血三寶」：補鐵還不夠 維生素B12、蛋白質也不能少 - 食力 foodNEXT",
-    summary: "2026-09-01 07:00，食力 foodNEXT發布一則來自taiwan的技術創新情報，主題為「吃素容易貧血？營養師揭「造血三寶」：補鐵還不夠 維生素B12、蛋白質也不能少 - 食力 foodNEXT」。從標題可辨識的關鍵訊號包括蛋白，顯示事件與技術創新相關；目前僅依 RSS 標題與來源欄位整理，仍應點擊原始連結核對完整內容。",
-    impact: "新原料或製程可能改善口感、營養與量產穩定性，也可能提高研發驗證與法規審查需求。",
-    action: "請產品研發評估原料、加工技術與感官表現，安排小規模配方或口感測試以驗證可行性。",
-    owner: "產品研發",
-    source: "食力 foodNEXT",
-    url: "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtTVRTZGduOHBteDduOTQyYmIxQU1ybVgtY2twLXNvS3hrMXNWRDBoLXZaNGt6SjAtSV9XRnJNbnFNYlJ6UFJmOGVkM1d2QWl3X3hjcUlHSWMxaDU2dVl2V0hJU3pzVVgwZHc?oc=5",
-    priority: "中",
-    publishedAt: "2026-09-01",
-    collectedAt: "2026-12-21",
-    score: 75,
-  },
-  {
-    id: 4248989,
-    region: "台灣",
-    topic: "市場趨勢",
-    title: "95%客人不是素食者 英國首家米其林星級植物性餐廳怎麼做到？ - 食力 foodNEXT",
-    summary: "2025-12-18 08:00，食力 foodNEXT發布一則來自taiwan的市場趨勢情報，主題為「95%客人不是素食者 英國首家米其林星級植物性餐廳怎麼做到？ - 食力 foodNEXT」。從標題可辨識的關鍵訊號包括相關市場訊號，顯示事件與市場趨勢相關；目前僅依 RSS 標題與來源欄位整理，仍應點擊原始連結核對完整內容。",
-    impact: "市場訊號顯示需求、價格或通路正在變化，齋滋味應以實際回購與使用情境驗證，而非只追逐單一話題。",
-    action: "持續追蹤價格、通路與消費者需求訊號，將具一致性的變化納入下一季產品與業務規劃。",
-    owner: "產品研發",
-    source: "食力 foodNEXT",
-    url: "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fWEtnNERnYWtYVXFCVHc3N3VrTkoxdUN2eVJTTldEaDdLS1oySWU3aURMemFyNF9VTFkwZjQxc1FPUHJGcnpjWUwyTUh5X0stUkVuZzM4UEs2dWNKcXROdTVsYTdkQVFV?oc=5",
-    priority: "中",
-    publishedAt: "2025-12-18",
-    collectedAt: "2026-12-21",
-    score: 75,
-  },
-  {
-    id: 63248062,
-    region: "台灣",
-    topic: "食安事件",
-    title: "苦茶油農友專訪-食安爭議延燒 原料來源與追溯能力成焦點 - 上下游",
-    summary: "2026-08-09 07:00，上下游 News&Market發布一則來自newsmarket的食安事件情報，主題為「苦茶油農友專訪-食安爭議延燒 原料來源與追溯能力成焦點 - 上下游」。從標題可辨識的關鍵訊號包括食安，顯示事件與食安事件相關；目前僅依 RSS 標題與來源欄位整理，仍應點擊原始連結核對完整內容。",
-    impact: "事件可能提高消費者對原料、製程與追溯透明度的要求，齋滋味應優先確認自身供應鏈與品保紀錄。",
-    action: "立即核對相關原料、供應商批次與內部檢驗紀錄，更新異常通報及召回應變 SOP。",
-    owner: "產品研發",
-    source: "上下游 News&Market",
-    url: "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MMmtDMkdxeURfRzlFc2twWUJnZFN5dkU0NlhBX0NnRjBpYjJGZzh4UElZcVk4Zm5wMFJxcGMtSHBXblpfbUljem5EZXIzMUFIYUh5MQ?oc=5",
-    priority: "中",
-    publishedAt: "2026-08-09",
-    collectedAt: "2026-12-21",
-    score: 75,
-  },
-  {
-    id: 59700993,
+    id: 29073971,
     region: "台灣",
     topic: "法規政策",
-    title: "【透明餐桌】6520 人連署送交食藥署，要求食品標示原料來源國，食藥署承諾研議（涉己） - 上下游",
-    summary: "2026-07-07 07:00，上下游 News&Market發布一則來自newsmarket的法規政策情報，主題為「【透明餐桌】6520 人連署送交食藥署，要求食品標示原料來源國，食藥署承諾研議（涉己） - 上下游」。從標題可辨識的關鍵訊號包括標示，顯示事件與法規政策相關；目前僅依 RSS 標題與來源欄位整理，仍應點擊原始連結核對完整內容。",
+    title: "【倡議】食物從哪裡來，你有權知道─連署要求「加工食品，應標示主要原料原產地」 - 上下游",
+    summary: "2026-06-28 07:00，上下游 News&Market發布一則來自newsmarket的法規政策情報，主題為「【倡議】食物從哪裡來，你有權知道─連署要求「加工食品，應標示主要原料原產地」 - 上下游」。從標題可辨識的關鍵訊號包括標示，顯示事件與法規政策相關；目前僅依 RSS 標題與來源欄位整理，仍應點擊原始連結核對完整內容。",
     impact: "政策變化可能影響產品命名、標示、宣稱或出口合規，提前盤點可降低改版與下架風險。",
     action: "由品保法規團隊追蹤正式條文與生效日期，盤點產品標示、宣稱及出口文件的影響。",
     owner: "產品研發",
     source: "上下游 News&Market",
-    url: "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1fNHhUVzh3ZVJXZUdrT0xXaThBYTV0WjNmeUhmN09yWG9sNVZJeWFLOE5KbGdrVThZaGliZUhBdFZiNENfRlRWZnZNbU5vZkVRR2NTTg?oc=5",
+    url: "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNbzZ1aVdfZVNqTTd4Y3FFUEQ2WnRydEVQSjJsSjB3NHB5X3NtRU1FbXJjekx5QVlIbUNJUVNMSHJKV1VYRWQ2aWVaVHJNdXRUa3EwVA?oc=5",
     priority: "中",
-    publishedAt: "2026-07-07",
-    collectedAt: "2026-12-21",
+    publishedAt: "2026-06-28",
+    collectedAt: "2026-12-22",
+    score: 75,
+  },
+  {
+    id: 45500216,
+    region: "台灣",
+    topic: "食安事件",
+    title: "03 不公平的賽局》越南老闆改寫遊戲規則：菜價、食安、人地競爭 - 上下游",
+    summary: "2026-03-08 08:00，上下游 News&Market發布一則來自newsmarket的食安事件情報，主題為「03 不公平的賽局》越南老闆改寫遊戲規則：菜價、食安、人地競爭 - 上下游」。從標題可辨識的關鍵訊號包括食安，顯示事件與食安事件相關；目前僅依 RSS 標題與來源欄位整理，仍應點擊原始連結核對完整內容。",
+    impact: "事件可能提高消費者對原料、製程與追溯透明度的要求，齋滋味應優先確認自身供應鏈與品保紀錄。",
+    action: "立即核對相關原料、供應商批次與內部檢驗紀錄，更新異常通報及召回應變 SOP。",
+    owner: "產品研發",
+    source: "上下游 News&Market",
+    url: "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wOFhJOVpKRjRuQXIwY1ViY3lhUXF3RC0zc2ZvVWc0MjZXdUJoR0RoaC1tWHpDdktWZDhmWTI4TDAyMERia3A1czJiSlpuYzFnZTJINQ?oc=5",
+    priority: "中",
+    publishedAt: "2026-03-08",
+    collectedAt: "2026-12-22",
+    score: 75,
+  },
+  {
+    id: 838393,
+    region: "台灣",
+    topic: "法規政策",
+    title: "台美關稅談判，消基會呼籲，勿犧牲食安，應維持萊豬內臟容殘值、強化肉品產地標示 - 上下游",
+    summary: "2025-08-06 07:00，上下游 News&Market發布一則來自newsmarket的法規政策情報，主題為「台美關稅談判，消基會呼籲，勿犧牲食安，應維持萊豬內臟容殘值、強化肉品產地標示 - 上下游」。從標題可辨識的關鍵訊號包括標示，顯示事件與法規政策相關；目前僅依 RSS 標題與來源欄位整理，仍應點擊原始連結核對完整內容。",
+    impact: "政策變化可能影響產品命名、標示、宣稱或出口合規，提前盤點可降低改版與下架風險。",
+    action: "由品保法規團隊追蹤正式條文與生效日期，盤點產品標示、宣稱及出口文件的影響。",
+    owner: "產品研發",
+    source: "上下游 News&Market",
+    url: "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGeWpYdk9YY2tTU1NKTkhJSUg5LXFfTmVfSkNtUU4zcHZ6ZW1TNy01MHNWcjNhSm80THlBQUhWQXBPYTZkTFRRME53RVFBQnRadkNRMA?oc=5",
+    priority: "中",
+    publishedAt: "2025-08-06",
+    collectedAt: "2026-12-22",
+    score: 75,
+  },
+  {
+    id: 21720839,
+    region: "台灣",
+    topic: "法規政策",
+    title: "【透明餐桌】食品應標示原料來源，連署 54 小時達五千人，踏出改革第一步 - 上下游",
+    summary: "2026-07-01 07:00，上下游 News&Market發布一則來自newsmarket的法規政策情報，主題為「【透明餐桌】食品應標示原料來源，連署 54 小時達五千人，踏出改革第一步 - 上下游」。從標題可辨識的關鍵訊號包括標示，顯示事件與法規政策相關；目前僅依 RSS 標題與來源欄位整理，仍應點擊原始連結核對完整內容。",
+    impact: "政策變化可能影響產品命名、標示、宣稱或出口合規，提前盤點可降低改版與下架風險。",
+    action: "由品保法規團隊追蹤正式條文與生效日期，盤點產品標示、宣稱及出口文件的影響。",
+    owner: "產品研發",
+    source: "上下游 News&Market",
+    url: "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tMDJfa3dfY3UwZWZ4QXBMczF4eUdFOHo3SE40WVhOcnhpTWZCRjMyUnhsQzl3amlibGFYOUVZcnJwM3J6a2kyc0FzcVJtMmphZnFadw?oc=5",
+    priority: "中",
+    publishedAt: "2026-07-01",
+    collectedAt: "2026-12-22",
+    score: 75,
+  },
+  {
+    id: 41605963,
+    region: "美國",
+    topic: "市場趨勢",
+    title: "Meat substitutes are only a small part of the 植物基 market - FoodNavigator.com",
+    summary: "2026-04-21 07:00，FoodNavigator.com發布一則來自usa的市場趨勢情報，主題為「Meat substitutes are only a small part of the 植物基 market - FoodNavigator.com」。從標題可辨識的關鍵訊號包括market，顯示事件與市場趨勢相關；目前僅依 RSS 標題與來源欄位整理，仍應點擊原始連結核對完整內容。",
+    impact: "市場訊號顯示需求、價格或通路正在變化，齋滋味應以實際回購與使用情境驗證，而非只追逐單一話題。",
+    action: "持續追蹤價格、通路與消費者需求訊號，將具一致性的變化納入下一季產品與業務規劃。",
+    owner: "產品研發",
+    source: "FoodNavigator.com",
+    url: "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUUVObUUtSnVjcS03WHpMcmQ2UjBHOGI3WEhwRTBOTW03czZsRkJlMWhXeE9LSHJ3YVBtNURkN0YwZkp3Zzc3dERnWEFNU3hRQUJUdzYtNHZQcG1LVmtCX1dJLU5VcjJaQVZacmtZLUFIYUptZGhBcldmRnZ2OEtJb2xiOXdPVDNmbHAwWnVBSjY5Ml9nRXNjbElBOA?oc=5",
+    priority: "中",
+    publishedAt: "2026-04-21",
+    collectedAt: "2026-12-22",
     score: 75,
   }
 ];
@@ -419,7 +419,7 @@ const amazonWatch: AmazonProductItem[] = [
     insight: "主打常溫保存突破北美冷鏈高運費痛點；留意商品大標題為 Luncheon Meat Slices 而五點描述提及 vegan bacon strips，建議持續觀察買家對切型之評論回饋。",
     latestReview: "目前為新品上架階段（0 則買家評論），系統每日 06:00 自動巡檢破蛋首評、價格變動與庫存狀態。",
     url: "https://www.amazon.com/dp/B0H68ZJF27",
-    checkedAt: "2026/12/21 08:55",
+    checkedAt: "2026/12/22 11:01",
     alertFlag: "正常"
   },
   {
@@ -436,7 +436,7 @@ const amazonWatch: AmazonProductItem[] = [
     insight: "列為 Amazon 品牌旗艦館（VEGAN SELECT SINCE 1993）首頁核心單品，直接鎖定北美早餐、早午餐與漢堡夾層的純素培根（Vegan Bacon）高頻消費場景。",
     latestReview: "目前為新品上架階段（0 則買家評論），系統每日 06:00 自動巡檢破蛋首評、價格變動與庫存狀態。",
     url: "https://www.amazon.com/dp/B0GF6K7B6G",
-    checkedAt: "2026/12/21 08:55",
+    checkedAt: "2026/12/22 11:01",
     alertFlag: "正常"
   }
 ];
@@ -696,7 +696,7 @@ export default function Home() {
           </div>
           <div className="masthead-meta">
             <div className="date-line">
-              <p className="eyebrow">2026年12月21日・星期一</p>
+              <p className="eyebrow">2026年12月22日・星期二</p>
             </div>
             <div className="summary-line">今日彙整 {freshIntelligence.length} 則 · {highPriorityCount} 則核心關注</div>
           </div>
@@ -704,7 +704,7 @@ export default function Home() {
 
         <div className="subline-bar">
           <div>台灣 / 美國 / 澳洲 / 歐洲市場 · 每日自動更新</div>
-          <div>最後更新：<time dateTime="2026-12-21T08:55:30+08:00">2026/12/21 08:55</time></div>
+          <div>最後更新：<time dateTime="2026-12-22T11:01:09+08:00">2026/12/22 11:01</time></div>
         </div>
 
         <section className="briefing" id="today">
@@ -979,7 +979,7 @@ export default function Home() {
             <div className="reputation-intro">
               <p className="section-kicker">REPUTATION WATCH</p>
               <h2>齋之味網路風評</h2>
-              <p>每日 06:00 檢查公開評價與品牌提及；Google 評論最近查核：2026/12/21 08:55。</p>
+              <p>每日 06:00 檢查公開評價與品牌提及；Google 評論最近查核：2026/12/22 11:01。</p>
             </div>
             <div className="reputation-grid">
               {reputationWatch.map((item) => (
